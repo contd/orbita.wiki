@@ -4,6 +4,7 @@ Releases
 
 ## Automated test reports
 
+- [Run 36, attempt 1](Test-Reports-36-1)
 - [Run 35, attempt 1](Test-Reports-35-1)
 - [Run 34, attempt 1](Test-Reports-34-1)
 - [Run 33, attempt 1](Test-Reports-33-1)
